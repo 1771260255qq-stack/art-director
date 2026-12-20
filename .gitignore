@@ -1,0 +1,4 @@
+design-library/reviews/*
+!design-library/reviews/.gitkeep
+.DS_Store
+Thumbs.db
