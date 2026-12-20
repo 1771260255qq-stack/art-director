@@ -14,6 +14,18 @@ git clone https://github.com/1771260255qq-stack/art-director.git
 
 > 使用 art-director 为科研展览设计首页。参考明日方舟切换场景时的方向感，保留展览自己的视觉语言。在手机和桌面上验证。
 
+## v2 如何选择配套技能
+
+Art Director 根据当前任务查阅[技能路由表](references/routing.md)，再读取本机相应的技能文件。它通过指引让当前助手组织工作，不会启动另一个模型，也不会自行安装依赖。没有配套技能时仍能使用核心设计流程。
+
+- **按钮按压**　优先使用项目已有的 CSS 和 animate 指引。
+- **多段滚动叙事**　先确定叙事顺序。已有 GSAP 的项目可组合时间轴、滚动和对应框架的生命周期指引。
+- **只读评审**　交付可定位的问题和验证建议，保留源码与经验库原状。
+
+新版复用原技能名。并行试用时将本分支检出到自动发现目录之外，用完整路径指定该目录里的 SKILL.md。避免同时在发现目录安装两个同名版本。原有共享库可通过任务明确指定，升级前请保留私有反馈。
+
+可按[验收场景](references/scenarios.md)在 Codex 和 Gemini 分别试用。技能文件的读取、实际采用的规则和通过的测试需要分别说明。
+
 ## 案例与复查
 
 [设计经验库](design-library/INDEX.md) 收录 11 个案例。比如从 [Pentagram](design-library/cases/pentagram-family.md) 学习如何用共同规则生成一组标识，从 [ONS](design-library/cases/ons-highlight.md) 学习如何让读者跨图追踪同一对象。每条都有来源、适用边界和验证办法。分析文字来自本项目，原作归各自权利人所有。
