@@ -5,7 +5,7 @@
 ## 快速使用
 
 ```sh
-git clone https://github.com/1771260255qq-stack/art-director.git
+git clone --branch codex/art-director-v2 https://github.com/1771260255qq-stack/art-director.git
 ```
 
 把整个 `art-director` 文件夹放到客户端的技能目录，保留 [SKILL.md](SKILL.md) 和子目录。也可以直接让支持读取本地文件的助手打开这个文件。多个客户端共用时，可让它们指向同一份 `design-library`。
@@ -28,7 +28,7 @@ Art Director 根据当前任务查阅[技能路由表](references/routing.md)，
 
 ## 案例与复查
 
-[设计经验库](design-library/INDEX.md) 收录 11 个案例。比如从 [Pentagram](design-library/cases/pentagram-family.md) 学习如何用共同规则生成一组标识，从 [ONS](design-library/cases/ons-highlight.md) 学习如何让读者跨图追踪同一对象。每条都有来源、适用边界和验证办法。分析文字来自本项目，原作归各自权利人所有。
+[设计经验库](design-library/INDEX.md) 收录 12 个案例。新设计可按[创意方向](references/creative-direction.md)比较不同操作路径，参考[水母导航](design-library/cases/neural-creator-relations.md)如何用形态表达真实关系。比如从 [Pentagram](design-library/cases/pentagram-family.md) 学习如何用共同规则生成一组标识，从 [ONS](design-library/cases/ons-highlight.md) 学习如何让读者跨图追踪同一对象。每条都有来源、适用边界和验证办法。分析文字来自本项目，原作归各自权利人所有。
 
 可直接阅读 Markdown，也可在仓库根目录用 PowerShell 7 搜索。
 

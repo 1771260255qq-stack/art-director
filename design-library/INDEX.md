@@ -3,6 +3,7 @@
 先查问题，再选案例。目录链接按问题组织，文件可独立阅读。案例记录的是设计判断，不能代替真实项目验证。
 
 - [换场时保持方向感](cases/arknights-orientation.md) · 品牌展示 导航 滚动 动效 · 界面观察
+- [让画面表达真实关系](cases/neural-creator-relations.md) · 创作看板 水母 信息架构 知识图谱 动效 视觉隐喻 · 资料分析
 - [从一条规则生成品牌家族](cases/pentagram-family.md) · 品牌 原创 图形 系统 · 资料分析
 - [不等宽构图仍然有秩序](cases/ibm-grid.md) · 布局 栅格 排版 响应式 · 资料分析
 - [把工作对象放在导航之前](cases/linear-attention.md) · 后台 降噪 工具栏 层级 · 资料分析
