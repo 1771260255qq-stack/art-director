@@ -5,7 +5,7 @@
 ## 快速使用
 
 ```sh
-git clone --branch codex/art-director-v3 https://github.com/1771260255qq-stack/art-director.git
+git clone --branch codex/art-director-v4 https://github.com/1771260255qq-stack/art-director.git
 ```
 
 把整个 `art-director` 文件夹放到客户端的技能目录，保留 [SKILL.md](SKILL.md) 和子目录。也可以直接让支持读取本地文件的助手打开这个文件。多个客户端共用时，可让它们指向同一份 `design-library`。
@@ -14,7 +14,11 @@ git clone --branch codex/art-director-v3 https://github.com/1771260255qq-stack/a
 
 > 使用 art-director 为科研展览设计首页。参考明日方舟切换场景时的方向感，保留展览自己的视觉语言。在手机和桌面上验证。
 
-## V3 如何定案
+## V4 如何决定投入
+
+小修沿用现有体系。视觉表现重要时，按[创意方向](references/creative-direction.md)主动探索，先构思画面，再按不确定性决定是否试做效果图。可选用本地 MotionSites，无需 MCP 或任何固定配套库。尊重离线、素材许可和成本限制。遇到冲突优先保留关键体验，用[实际渲染与操作](references/field-guide.md)分别检验审美和功能。
+
+## 如何定案
 
 [融合与定案](references/synthesis.md)把参考拆成解决具体问题的手法。能共存就统一表达，互相干扰就分场景或舍弃。现有方案都不合适时，从真实内容推导可复用模板。定案前先用反例审视首选，再决定是否调整。小修只检查对应风险。
 
@@ -24,8 +28,8 @@ git clone --branch codex/art-director-v3 https://github.com/1771260255qq-stack/a
 
 ```sh
 git fetch origin
-git switch codex/art-director-v3
-git pull --ff-only origin codex/art-director-v3
+git switch codex/art-director-v4
+git pull --ff-only origin codex/art-director-v4
 ```
 
 ## 如何选择配套技能
