@@ -5,7 +5,7 @@
 ## 快速使用
 
 ```sh
-git clone --branch codex/art-director-v2 https://github.com/1771260255qq-stack/art-director.git
+git clone --branch codex/art-director-v3 https://github.com/1771260255qq-stack/art-director.git
 ```
 
 把整个 `art-director` 文件夹放到客户端的技能目录，保留 [SKILL.md](SKILL.md) 和子目录。也可以直接让支持读取本地文件的助手打开这个文件。多个客户端共用时，可让它们指向同一份 `design-library`。
@@ -14,7 +14,21 @@ git clone --branch codex/art-director-v2 https://github.com/1771260255qq-stack/a
 
 > 使用 art-director 为科研展览设计首页。参考明日方舟切换场景时的方向感，保留展览自己的视觉语言。在手机和桌面上验证。
 
-## v2 如何选择配套技能
+## V3 如何定案
+
+[融合与定案](references/synthesis.md)把参考拆成解决具体问题的手法。能共存就统一表达，互相干扰就分场景或舍弃。现有方案都不合适时，从真实内容推导可复用模板。定案前先用反例审视首选，再决定是否调整。小修只检查对应风险。
+
+> 使用 art-director 设计一个音乐创作平台。作品展要有舞台感，编辑器要能连续操作。参考明日方舟与 Linear，自己决定哪些值得保留。给出可复用布局和验证条件。
+
+已有 Git 克隆可在工作区干净时更新。复制安装的目录需从新版克隆同步，保留自己的私有记录。
+
+```sh
+git fetch origin
+git switch codex/art-director-v3
+git pull --ff-only origin codex/art-director-v3
+```
+
+## 如何选择配套技能
 
 Art Director 根据当前任务查阅[技能路由表](references/routing.md)，再读取本机相应的技能文件。它通过指引让当前助手组织工作，不会启动另一个模型，也不会自行安装依赖。没有配套技能时仍能使用核心设计流程。
 

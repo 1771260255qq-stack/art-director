@@ -1,4 +1,4 @@
 interface:
   display_name: "Art Director"
-  short_description: "Choose and test a visual direction for original interfaces"
+  short_description: "Blend design references, critique proposals and test original UI"
   default_prompt: "Use $art-director to design an original interface grounded in the primary user task."
